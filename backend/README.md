@@ -1,0 +1,11 @@
+backend/
+  server.js
+  routes/
+    auth.js
+  controllers/
+    authController.js
+  middleware/
+    authMiddleware.js
+  models/
+    User.js
+  .env
